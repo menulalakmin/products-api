@@ -1,4 +1,4 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.Product;
 
 // A PhysicalProduct IS-A Product because it is a
 // type of Product that inherits its properties and
@@ -8,7 +8,9 @@ package uk.ac.westminster.products_api;
 // Products rather than being a type of Product,
 // which is a HAS-A relationship.
 
-public class PhysicalProduct extends Product implements Discountable{
+import uk.ac.westminster.products_api.Discountable;
+
+public class PhysicalProduct extends Product implements Discountable {
 
     private double weight;
     private String dimensions;
